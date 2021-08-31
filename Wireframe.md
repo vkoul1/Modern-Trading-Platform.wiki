@@ -1,1 +1,0 @@
-![Wireframe](https://lucid.app/lucidchart/invitations/accept/inv_96c062bd-546f-41ad-9ec1-a09e471bfc3b?viewport_loc=-417%2C107%2C3526%2C1524%2CgY38zrbd.TIa)
