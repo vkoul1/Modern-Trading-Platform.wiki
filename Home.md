@@ -1,5 +1,6 @@
 Welcome to the Modern-Trading-Platform wiki!
-Features:
+
+# Expected Features:
 
 * Gradle
 * OAuth Configuration
